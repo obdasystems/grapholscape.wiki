@@ -70,3 +70,4 @@ const defaultSettings = {
 const grapholscape = new Grapholscape(grapholFile, container, defaultSettings)
 grapholscape.then( ... )
 ```
+> **Note** : for the key **`theme`** it is possible to specify more information than just a `value` in the list. Read more [here](https://github.com/obdasystems/grapholscape/wiki/Themes#default-theme-customization)
